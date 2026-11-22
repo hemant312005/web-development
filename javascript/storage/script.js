@@ -28,7 +28,8 @@ function PasswordVisibility() {
   if (BN.innerHTML === `<i class="bi bi-eye"></`) {
     IN.type = "text";
     BN.innerHTML = `<i class="bi bi-eye-slash"></i>`;
-  } else {
+  } 
+  else {
     IN.type = "password";
     BN.innerHTML = `<i class="bi bi-eye"></i>`;
   }
