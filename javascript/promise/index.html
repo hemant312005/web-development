@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fetchData(D) {
+        return new Promise((resolve, reject) => {
+        setTimeout(() => {
+        if (D === 5) {
+        reject("Data not Found");
+        } 
+        else {
+        console.log(D);
+        resolve("Data Found");
+        }
+        }, 2000);
+        });
+}
+fetchData(1)
+  .then(() => fetchData(2))
+  .then(() => fetchData(3))
+  .then(() => fetchData(4))
+  .then(() => fetchData(5))
+  .then(() => fetchData(6))
+  .catch(() => {
+    console.log("five Not Found");
+  });
+    </script>
+</body>
+</html>
