@@ -7,28 +7,50 @@
 </head>
 <body>
     <script>
-        function fetchData(D) {
-        return new Promise((resolve, reject) => {
-        setTimeout(() => {
-        if (D === 5) {
-        reject("Data not Found");
-        } 
-        else {
-        console.log(D);
-        resolve("Data Found");
-        }
-        }, 2000);
-        });
-}
-fetchData(1)
-  .then(() => fetchData(2))
-  .then(() => fetchData(3))
-  .then(() => fetchData(4))
-  .then(() => fetchData(5))
-  .then(() => fetchData(6))
-  .catch(() => {
-    console.log("five Not Found");
-  });
+      //synchronus
+      function start()
+      {
+          console.log("start")
+      }
+      function middle()
+      {
+          console.log("middle")
+      }
+      function end()
+      {
+          console.log("end")
+      }
+      // start();
+      // middle();
+      // end();
+      //Asynchronus
+      start()
+      setTimeout(()=>{middle()},2000);//delay by 2 sec 
+      end();
+      //promise resolving problem of callback hell
+//         function fetchData(D) 
+//         {
+//         return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//         if (D === 5) {
+//         reject("Data not Found");
+//         }
+//         else {
+//         console.log(D);
+//         resolve("Data Found");
+//         }
+//         },2000);
+//         });
+// }
+// fetchData(1)
+//   .then(() => fetchData(2))
+//   .then(() => fetchData(3))
+//   .then(() => fetchData(4))
+//   .then(() => fetchData(5))
+//   .then(() => fetchData(6))
+//   .catch(() => {
+//     console.log("five Not Found");
+//   });
     </script>
 </body>
 </html>
