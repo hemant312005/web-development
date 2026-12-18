@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <i class="bi bi-file-lock" style="font-size:80px;"></i>
+    <div class="box">
+        <div>
+            <h1>Password Manager</h1>
+            <p>Store your website credentials securely</p>
+        </div>
+        <div>
+             <div class="div" style="display:none;">
+                <p>Add New password</p>
+                <p>Website name</p>
+                <input type="text" id="name">
+                <p>Website Url</p>
+                <input type="url" id="url">
+                <p>Username or email</p>
+                <input type="email" id="email">
+                <p>Password</p>
+                <input type="password" id="password">
+             </div>
+            <button id="addbtn">Add password</button>
+        </div>
+    </div>
+      <div>
+        <input type="text">
+        <button></button>
+      </div>
+      <div>
+        <table border="1" id="table">
+             <tr>
+                <th>Website</th>
+                <th>Username</th>
+                <th>Password</th>
+                <th>Actions</th>
+             </tr>
+        </table>
+      </div>
+    <script>
+        let addbtn=document.getElementById("addbtn");
+        let formfunction=()=>{
+          
+          let name=document.getElementById("name");
+          let url=document.getElementById("url");
+          let email=document.getElementById("email");
+          let password=document.getElementById("password");
+          let websitename=name.value;
+          let table=document.querySelector("#table");
+          table.innerHTML+=` 
+          <tr>
+                <th>${websitename}</th>
+                <th>${url.value}</th>
+                <th>${email.value}</th>
+                <th>${password.value}</th>
+           </tr>`
+        }
+        addbtn.addEventListener("click",formfunction);
+    </script>
+</body>
+</html>

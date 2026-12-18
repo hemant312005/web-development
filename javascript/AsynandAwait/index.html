@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greet1()
+        {
+           console.log("1");
+        }
+         function greet2()
+        {
+            console.log("2");
+        }
+        function greet3()
+        {
+            console.log("3");
+        }
+        function delay()
+        {
+            return  new Promise(
+                resolve =>{ 
+                 setTimeout(resolve,2000);
+            })
+        }
+       async function main()
+       {
+        greet1();
+        await delay();
+        greet2();
+        greet3();
+       }
+       main();
+    </script>
+</body>
+</html>

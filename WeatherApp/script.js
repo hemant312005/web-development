@@ -1,4 +1,4 @@
-let cityname=document.querySelector(".weather-city").value.trim();
+let cityname=document.querySelector(".weather-city").value;
 let date_time=document.querySelector(".weather-date-time")
 let data=document.querySelector(".weather-data")
 let forecast=document.querySelector(".weather-forecast")
@@ -29,6 +29,7 @@ const getweatherdata= async()=> {
       let response=await fetch(weatherurl)
       let data=response.json()
       temperature.innerText=data.main.temp;
+      console.log(temperature.innerText=data.main.temp)
     } 
     catch (error) 
     {

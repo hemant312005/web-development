@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <section class="container">
+        <!-- searchinputfieldcontainer -->
+       <div class="weather-header">
+        <form class="weather-search">
+            <i class="bi bi-search"></i>
+            <button onclick="getweatherdata()"></button>
+            <input type="text" class="cityName">
+        </form>
+       </div>
+       <!-- weatherinformationcontainer -->
+       <div class="weather-body">
+        <h1 class="weather-city"></h1>
+        <p class="weather-date-time"></p>
+        <div class="weather-data"></div>
+        <p class="weather-forecast"></p>
+        <div class="weather-icon"></div>
+        <p class="weather-temperature"></p>
+        <div class="weather-min-max">
+            <p class="weather-min"></p>
+            <p class="weather-max"></p>
+        </div>
+       </div>
+       <!-- weather-info -->
+       <div class="weather-info">
+        <div class="weathercard">
+            <div>
+                <p>feels like</p>
+                <p class="weather-feelslike">15&#176</p>
+            </div>
+        </div>
+        <div class="weathercard">
+            <div>
+                <p>humidty</p>
+                <p class="weather-humidity">15&#176</p>
+            </div>
+        </div>
+        <div class="weathercard">
+            <div>
+                <p>wind</p>
+                <p class="weather-wind">15&#176</p>
+            </div>
+        </div>
+        <div class="weathercard">
+            <div>
+                <p>Pressure</p>
+                <p class="weather-pressure">15&#176</p>
+            </div>
+        </div>
+       </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
