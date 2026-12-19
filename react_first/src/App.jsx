@@ -1,11 +1,12 @@
-
+import Student from "./component/Student";
+import Welcome from "./component/Welcome";
 function App() {
   return (
-    <>
-       <div>My first react app</div>
-       <h1 class="text-3xl font-bold underline">ghjkl</h1>
-    </>
-  )
+    <div>
+      <Welcome/>
+      <Student/>
+    </div>
+  );
 }
 
 export default App
