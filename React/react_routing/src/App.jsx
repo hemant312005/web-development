@@ -2,7 +2,7 @@ import React from 'react'
 import Header from './component/Header'
 import Login from './pages/login'
 import Register from './pages/Register'
-import { BrowserRouter,Router,Route } from 'react-router-dom';""
+import { BrowserRouter,Router,Route } from 'react-router-dom';
 function App() {
   return (
     <>
