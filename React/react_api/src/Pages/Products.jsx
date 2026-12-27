@@ -36,7 +36,7 @@ const Products = () => {
           </div>
         </div>
       ) : error ? (
-        <div className="w-full h-[90vh] flex justify-center items-center">
+        <div className="w-full h-[90vh] flex justify-center items-center ">
           <div className="flex flex-col gap-4 items-center justify-center">
             <VscErrorCompact className=" text-red-500 text-6xl" />
             {error}

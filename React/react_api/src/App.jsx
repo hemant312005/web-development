@@ -16,7 +16,7 @@ const App = () => {
           <Route path="/add-product" element={<AddProduct />} />
         </Routes>
       </BrowserRouter>
-      <Products/>
+      {/* <Products/> */}
     </>
   );
 };
