@@ -1,8 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Header from "./component/Header";
-import Home from "./Pages/Home";
-import Products from "./Pages/Products";
-import AddProduct from "./Pages/AddProduct";
+import Header from "./components/Header";
+import Home from "./pages/Home";
+import Products from "./pages/Products";
+import AddProduct from "./pages/AddProduct";
+import Footer from "./components/Footer";
+import ProductDetails from "./pages/ProductDetails";
 
 const App = () => {
   return (
@@ -12,11 +14,13 @@ const App = () => {
 
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/Products" element={<Products />} />
+          <Route path="/products" element={<Products />} />
           <Route path="/add-product" element={<AddProduct />} />
+          <Route path="/productDetails/:id" element={<ProductDetails />} />
         </Routes>
+
+        <Footer />
       </BrowserRouter>
-      {/* <Products/> */}
     </>
   );
 };
