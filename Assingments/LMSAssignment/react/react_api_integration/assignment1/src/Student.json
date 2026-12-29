@@ -1,0 +1,43 @@
+[
+    {
+        "id":1,
+        "name":"hemant",
+        "age":"21",
+        "course":"btech",
+        "isActive":"yes"
+
+    },
+    {
+        "id":2,
+        "name":"kalpesh",
+        "age":"22",
+        "course":"btech",
+        "isActive":"yes"
+
+    },
+    {
+        "id":3,
+        "name":"mohan",
+        "age":"21",
+        "course":"btech",
+        "isActive":"yes"
+
+    },
+    {
+        "id":4,
+        "name":"prince",
+        "age":"21",
+        "course":"bca",
+        "isActive":"yes"
+
+    },
+    {
+        "id":5,
+        "name":"kartik",
+        "age":"21",
+        "course":"btech",
+        "isActive":"no"
+
+    }
+   
+]
